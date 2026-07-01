@@ -1,0 +1,118 @@
+canonical_identifier: bkk:krp/KR6v0009/ZW/v1
+canonical_location: https://kanripo.org/bkk/KR6v0009/ZW/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛為心王菩薩說頭陀經（附註疏）
+  identifiers:
+    krp: KR6v0009
+    cbeta: ZW01n0008
+    cbeta_old_id: ZW01n0008
+    authorityid: CA0008370
+    json_key: ZW0008
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW01/ZW01n0008.xml
+    old_id: ZW01n0008
+  edition:
+    short: ZW
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0009_000-ZW.yaml, hash: 'sha256:ba7c4ad329d557610b70929ae4892026b1a6ff077f5ce0289976a2cc7ebbc293'}
+  - {seq: 1, filename: KR6v0009_001-ZW.yaml, hash: 'sha256:f9555d6385e8299235754477664a9aa99858c83e44920555c6ca61a124374e7b'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0009_000-ZW.markers.yaml, hash: 'sha256:3d2657d632e480b7bbc9f0c6c97ded34ef5d174c2edc077e07a8c5309e733f2c'}
+  - {seq: 1, role: markers, filename: assets/KR6v0009_001-ZW.markers.yaml, hash: 'sha256:48ddf47527b7df0e806c80d467d69dd9f705c52815219e51d98e32484d54bd5b'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0009_ZW_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 題解
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0009_ZW_000-mulu-2
+    span:
+    - front
+    - 785
+    - 785
+  label: 錄文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0009_ZW_001-juan-start
+    span:
+    - body
+    - 0
+    - 21906
+  label: 佛為心王菩薩說頭陀經
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0009_ZW_001-mulu-1
+    span:
+    - body
+    - 17211
+    - 17211
+  label: 附：關於《佛為心王菩薩說頭陀經》
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0009_ZW_001-mulu-2
+    span:
+    - body
+    - 17227
+    - 17227
+  label: 一　歷代著錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0009_ZW_001-mulu-3
+    span:
+    - body
+    - 18109
+    - 18109
+  label: 二　現存寫本及研究史
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0009_ZW_001-mulu-4
+    span:
+    - body
+    - 20565
+    - 20565
+  label: 三　兩個問題
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0009_ZW_001-mulu-5
+    span:
+    - body
+    - 20570
+    - 20570
+  label: 一、經文與註疏的卷數
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0009_ZW_001-mulu-6
+    span:
+    - body
+    - 20945
+    - 20945
+  label: 二、經文與註疏的作者
+  type: mulu
+  level: 1
+hash: sha256:e60c73e36cbfc3b6ef1b950acda1787915003cfaaf011aed121ae3734009e3c7
