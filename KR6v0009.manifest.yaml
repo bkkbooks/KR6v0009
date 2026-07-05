@@ -21,11 +21,11 @@ editions:
 - short: ZW
 assets:
   parts:
-  - {seq: 0, filename: KR6v0009_000.yaml, hash: 'sha256:5c7004f8e1400928096a618a4f8e079d05e413e8d81965b00012bb196b25e42b'}
-  - {seq: 1, filename: KR6v0009_001.yaml, hash: 'sha256:6594da8bf664cf1267c4a1bb213a44ce67e6c5f525a6b77aa5fc8d2b8a0760aa'}
+  - {seq: 0, filename: KR6v0009_000.yaml, hash: 'sha256:ba7c4ad329d557610b70929ae4892026b1a6ff077f5ce0289976a2cc7ebbc293'}
+  - {seq: 1, filename: KR6v0009_001.yaml, hash: 'sha256:f9555d6385e8299235754477664a9aa99858c83e44920555c6ca61a124374e7b'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0009_000.markers.yaml, hash: 'sha256:890c5ed4833cc872ef17d9b529f7a3255ef9992bba6dc56a8f246e06609fac30'}
-  - {seq: 1, role: markers, filename: assets/KR6v0009_001.markers.yaml, hash: 'sha256:0c06bcdf839aab4b101b6fbf0a85aef0bc997ec1c659e8befd58a1af69f9415b'}
+  - {seq: 0, role: markers, filename: assets/KR6v0009_000.markers.yaml, hash: 'sha256:a79f6cf8ca5187236ae170343f97bf04586b57efac7b08c46af77d0e8cb34e02'}
+  - {seq: 1, role: markers, filename: assets/KR6v0009_001.markers.yaml, hash: 'sha256:af0182ba3e502d5bcee990f0a9ee022348aa81cbeeaa6e0fb45ce645ab27a853'}
 table_of_contents:
 - ref:
     seq: 0
@@ -117,7 +117,4 @@ table_of_contents:
   label: 二、經文與註疏的作者
   type: mulu
   level: 1
-hash: sha256:622ce4229cd6c0d67d3934403d5da794a7990a5cbbdb2916cd006b24767dc2f0
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:1d17a8fe167fb1cb4c3ed811b113db1ad86250331bbb02386bd931f4c0816a00
