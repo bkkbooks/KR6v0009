@@ -21,17 +21,17 @@ editions:
 - short: ZW
 assets:
   parts:
-  - {seq: 0, filename: KR6v0009_000.yaml, hash: 'sha256:bf7b1fd78ecbc2efb6f954c59a8c74b43b555d9c4174383e333306bc555ee1b8'}
+  - {seq: 0, filename: KR6v0009_000.yaml, hash: 'sha256:80395f2855da4cca0c7697b4c0995b88ddf65f6a624962a72294e798668e319d'}
   - {seq: 1, filename: KR6v0009_001.yaml, hash: 'sha256:6738b247c00b0732f59200f537ba1bfb1b3df7ed9d375b3d56310ca9f91f41bd'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0009_000.markers.yaml, hash: 'sha256:b6ebca23ce446e585bee5c6b738e0603e9495a214600ea715b35437edbe1a903'}
+  - {seq: 0, role: markers, filename: assets/KR6v0009_000.markers.yaml, hash: 'sha256:2813979bfceb3036323d67a22955af58115a1e2e05009d296ac47cb8308f70f9'}
   - {seq: 1, role: markers, filename: assets/KR6v0009_001.markers.yaml, hash: 'sha256:3d18b76c371a92b5b3b50a3ebc7e2503ff60b4ef3c363ee1f7a8e107152d835c'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6v0009_ZW_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 題解
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0009_ZW_000-mulu-2
     span:
-    - front
+    - body
     - 785
     - 785
   label: 錄文
@@ -117,7 +117,7 @@ table_of_contents:
   label: 二、經文與註疏的作者
   type: mulu
   level: 1
-hash: sha256:5857bcae24682fcdd1154df365628c82d0babd048c60c1b5d2ec160b338f10b0
+hash: sha256:8c70ed527bb74d4b1cc3cd06cbabf07f534487977535aa35c1a159b87e737ddd
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
